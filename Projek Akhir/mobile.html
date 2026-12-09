@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jelajahi ROG Ally Gaming Handheld, ROG Phone Series, dan Zenfone Series resmi di ASUS Indonesia." />
+    <title>Mobile / Handhelds | ASUS Indonesia</title>
+    <link rel="shortcut icon" href="img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head><body>
+    <!-- Top Brand Sub-Bar (Official ASUS Indonesia Utility Bar) -->
+    <div class="top-utility-bar">
+        <div class="utility-inner">
+            <div class="subbrand-links">
+                <a href="mobile.html" title="Republic of Gamers">
+                    <img src="img/rog-wordmark.svg" alt="ROG" />
+                </a>
+                <span class="util-divider"></span>
+                <a href="display.html#proart" title="ProArt">
+                    <img src="img/proart-wordmark.svg" alt="ProArt" />
+                </a>
+                <span class="util-divider"></span>
+                <a href="networking.html#business-net" title="ASUS IoT">
+                    <img src="img/iot-wordmark.svg" alt="IoT" />
+                </a>
+            </div>
+            <div class="utility-links">
+                <a href="business.html" class="">Bisnis</a>
+                <span class="util-divider"></span>
+                <a href="store.html" class="">ASUS Online Store</a>
+                <span class="util-divider"></span>
+                <a href="support.html#myasus">MyASUS</a>
+                <span class="util-divider"></span>
+                <a href="index.html" class="region-badge">Indonesia</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="main-header-inner">
+            <div class="left-header">
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka Menu Navigasi">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <a href="index.html" class="asus-brand-logo" aria-label="ASUS Indonesia Beranda">
+                    <img src="img/logo-001.svg" alt="ASUS Logo" />
+                </a>
+            </div>
+
+            <nav class="center-header" aria-label="Menu Utama">
+                <ul class="nav-list">
+                    <li><a href="mobile.html" class="nav-item current-page" data-menu="mobile">Mobile / Handhelds</a></li>
+                    <li><a href="laptop.html" class="nav-item" data-menu="laptop">Laptop</a></li>
+                    <li><a href="display.html" class="nav-item" data-menu="display">Monitor / Desktop</a></li>
+                    <li><a href="components.html" class="nav-item" data-menu="components">Motherboard / Komponen</a></li>
+                    <li><a href="networking.html" class="nav-item" data-menu="networking">Jaringan / IoT / Server</a></li>
+                    <li><a href="accessories.html" class="nav-item" data-menu="accessories">Aksesoris</a></li>
+                </ul>
+            </nav>
+
+            <div class="right-header">
+                <a href="store.html" class="right-link hide-mobile ">Toko</a>
+                <a href="support.html" class="right-link hide-mobile ">Dukungan</a>
+                <button class="icon-action-btn" id="searchToggleBtn" aria-label="Cari Produk ASUS">
+                    <img src="img/header_search_light_hover.svg" alt="Cari" />
+                </button>
+                <div class="account-menu-wrapper">
+                    <button class="icon-action-btn" id="accountToggleBtn" aria-label="Akun ASUS">
+                        <img src="img/header_logout_light_hover.svg" alt="Akun" />
+                    </button>
+                    <div class="account-dropdown" id="accountDropdown">
+                        <div class="account-dropdown-header">Anggota ASUS</div>
+                        <a href="support.html#myasus">Masuk ke MyASUS</a>
+                        <a href="support.html#register">Registrasi Produk</a>
+                        <a href="support.html#rma">Status Perbaikan</a>
+                        <a href="store.html">Keranjang ASUS Store</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hover Mega-Menu Dropdown -->
+        <div class="mega-menu" id="megaMenu">
+            <div class="mega-menu-inner" id="megaMenuContent"></div>
+        </div>
+
+        <!-- Expandable Live Search Drawer -->
+        <div class="search-drawer" id="searchDrawer">
+            <div class="search-drawer-inner">
+                <div class="search-input-box">
+                    <img src="img/header_search_light_hover.svg" alt="Cari" />
+                    <input type="text" id="asusSearchInput" placeholder="Cari produk ASUS (mis. Zenbook, ExpertBook, Z790, ROG Swift, AiMesh)..." autocomplete="off" />
+                    <button type="button" id="searchCloseBtn" aria-label="Tutup Pencarian">&times;</button>
+                </div>
+                <div class="search-suggestions">
+                    <span class="suggestion-label">Pencarian Populer:</span>
+                    <button type="button" class="search-chip" data-query="Zenbook">ASUS Zenbook 14 OLED</button>
+                    <button type="button" class="search-chip" data-query="ExpertBook">ExpertBook B5 OLED</button>
+                    <button type="button" class="search-chip" data-query="Z790">NEW ASUS Z790</button>
+                    <button type="button" class="search-chip" data-query="ROG">ROG Swift 360Hz</button>
+                    <button type="button" class="search-chip" data-query="AiMesh">Extendable Router</button>
+                </div>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer-backdrop" id="mobileBackdrop"></div>
+    <aside class="mobile-drawer" id="mobileDrawer" aria-label="Navigasi Seluler">
+        <div class="mobile-drawer-header">
+            <img src="img/logo-001.svg" alt="ASUS" />
+            <button id="mobileCloseBtn" aria-label="Tutup Menu">&times;</button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="mobile.html">Mobile / Handhelds</a></li>
+            <li><a href="laptop.html">Laptop</a></li>
+            <li><a href="display.html">Monitor / Desktop</a></li>
+            <li><a href="components.html">Motherboard / Komponen</a></li>
+            <li><a href="networking.html">Jaringan / IoT / Server</a></li>
+            <li><a href="accessories.html">Aksesoris</a></li>
+            <li><a href="business.html">ASUS Business & Pendidikan</a></li>
+            <li><a href="store.html">ASUS Online Store</a></li>
+            <li><a href="support.html">Dukungan & Service Center</a></li>
+        </ul>
+    </aside>
+    <div class="breadcrumb-bar">
+        <div class="breadcrumb-inner">
+            <a href="index.html">Beranda</a> <span>/</span> <span class="current">Mobile / Handhelds</span>
+        </div>
+    </div>
+
+    <main>
+        <section class="subpage-hero dark-theme" style="background-image: url('img/game.jpg');">
+            <div class="subpage-hero-inner">
+                <div class="subpage-hero-copy">
+                    <span class="subpage-kicker">MOBILE &amp; HANDHELD GAMING</span>
+                    <h1>Bermain Tanpa Batas di Mana Saja</h1>
+                    <p>Dari konsol gaming PC genggam ROG Ally bertenaga Windows 11 hingga smartphone flagship ROG Phone dan Zenfone dengan stabilisasi gimbal.</p>
+                    <div class="subpage-hero-actions">
+                        <a href="#katalog-mobile" class="btn-primary">Lihat Katalog Perangkat</a>
+                        <a href="store.html" class="btn-secondary" style="background:#fff;">Cek Harga di ASUS Store</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="subpage-section" id="katalog-mobile">
+            <div class="subpage-section-header">
+                <div>
+                    <h2>Lini Mobile &amp; Handhelds ASUS Indonesia</h2>
+                    <p>Filter berdasarkan seri perangkat genggam atau smartphone pilihan Anda.</p>
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <button type="button" class="filter-btn active" data-filter="all">Semua Perangkat</button>
+                <button type="button" class="filter-btn" data-filter="handheld">ROG Ally Handheld</button>
+                <button type="button" class="filter-btn" data-filter="rog-phone">ROG Phone Series</button>
+                <button type="button" class="filter-btn" data-filter="zenfone">Zenfone Series</button>
+            </div>
+
+            <div class="catalog-grid">
+                <article class="catalog-card" id="handheld" data-category="handheld">
+                    <div class="catalog-card-media">
+                        <span class="catalog-badge blue">Terlaris</span>
+                        <img src="img/game.jpg" alt="ROG Ally X Gaming Handheld" />
+                    </div>
+                    <div class="catalog-card-body">
+                        <span class="catalog-series">ROG Ally Handheld</span>
+                        <h3>ROG Ally X (RC72LA)</h3>
+                        <p>Konsol gaming PC Windows 11 generasi terbaru dengan baterai 80Wh, RAM 24GB LPDDR5X, dan SSD 1TB M.2 2280.</p>
+                        <ul class="spec-bullets">
+                            <li>Prosesor AMD Ryzen&trade; Z1 Extreme</li>
+                            <li>Layar 7" FHD 120Hz FreeSync&trade; Premium (500 nits)</li>
+                            <li>Baterai 80Wh &amp; Dual USB-C (USB4 + PD 3.0)</li>
+                        </ul>
+                        <div class="catalog-card-footer">
+                            <div class="price-tag">Rp 13.999.000 <small>Garansi Resmi 2 Tahun</small></div>
+                            <div class="card-btn-group">
+                                <button type="button" class="btn-outline-sm" data-modal-title="ROG Ally X (RC72LA)" data-modal-desc="ROG Ally X membawa kapasitas baterai dua kali lebih besar (80Wh), memori 24GB LPDDR5X-7500, serta ergonomika tombol yang ditingkatkan untuk sesi gaming maraton." data-modal-img="img/game.jpg">Detail</button>
+                                <a href="store.html" class="btn-solid-sm">Beli</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="catalog-card" data-category="handheld">
+                    <div class="catalog-card-media">
+                        <span class="catalog-badge">Handheld PC</span>
+                        <img src="img/monitor_360hz.webp" alt="ROG Ally Z1 Extreme" />
+                    </div>
+                    <div class="catalog-card-body">
+                        <span class="catalog-series">ROG Ally Handheld</span>
+                        <h3>ROG Ally (RC71L) Z1 Extreme</h3>
+                        <p>Ringan hanya 608 gram dengan sistem pendingin Zero Gravity untuk bermain game AAA dalam posisi apa pun.</p>
+                        <ul class="spec-bullets">
+                            <li>AMD Ryzen&trade; Z1 Extreme (8-core / 16-thread)</li>
+                            <li>16GB LPDDR5 + 512GB PCIe 4.0 NVMe SSD</li>
+                            <li>Mendukung ROG XG Mobile eGPU</li>
+                        </ul>
+                        <div class="catalog-card-footer">
+                            <div class="price-tag">Rp 10.499.000 <small>Termasuk Xbox Game Pass</small></div>
+                            <div class="card-btn-group">
+                                <button type="button" class="btn-outline-sm" data-modal-title="ROG Ally (RC71L)" data-modal-desc="Mainkan game dari Steam, Xbox Game Pass, Epic Games, dan GOG dalam satu perangkat ringan 608 gram berlayar sentuh 120Hz." data-modal-img="img/monitor_360hz.webp">Detail</button>
+                                <a href="store.html" class="btn-solid-sm">Beli</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="catalog-card" id="rog-phone" data-category="rog-phone">
+                    <div class="catalog-card-media">
+                        <span class="catalog-badge blue">Flagship Gaming</span>
+                        <img src="img/main_hero_img.jpg" alt="ROG Phone 8 Pro" />
+                    </div>
+                    <div class="catalog-card-body">
+                        <span class="catalog-series">ROG Phone Series</span>
+                        <h3>ROG Phone 8 Pro Edition</h3>
+                        <p>Smartphone gaming ultra-tipis dengan AniMe Vision Mini-LED, rating tahan air IP68, dan kamera telefoto 3x.</p>
+                        <ul class="spec-bullets">
+                            <li>Snapdragon&reg; 8 Gen 3 Mobile Platform</li>
+                            <li>Layar 6.78" LTPO AMOLED 165Hz (2500 nits)</li>
+                            <li>AirTrigger Ultrasonik &amp; AeroActive Cooler X</li>
+                        </ul>
+                        <div class="catalog-card-footer">
+                            <div class="price-tag">Rp 14.999.000 <small>16GB / 512GB</small></div>
+                            <div class="card-btn-group">
+                                <button type="button" class="btn-outline-sm" data-modal-title="ROG Phone 8 Pro" data-modal-desc="ROG Phone 8 Pro memadukan performa gaming kompetitif dengan desain elegan tahan debu dan air IP68 serta pendinginan konduksi GameCool 8." data-modal-img="img/main_hero_img.jpg">Detail</button>
+                                <a href="store.html" class="btn-solid-sm">Beli</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="catalog-card" id="zenfone" data-category="zenfone">
+                    <div class="catalog-card-media">
+                        <span class="catalog-badge">AI Flagship</span>
+                        <img src="img/content-img6.jpg" alt="ASUS Zenfone 11 Ultra" />
+                    </div>
+                    <div class="catalog-card-body">
+                        <span class="catalog-series">Zenfone Series</span>
+                        <h3>ASUS Zenfone 11 Ultra</h3>
+                        <p>Dilengkapi 6-Axis Hybrid Gimbal Stabilizer 3.0 dan fitur AI Call Translator serta AI Transcript real-time.</p>
+                        <ul class="spec-bullets">
+                            <li>6-Axis Hybrid Gimbal Stabilizer 3.0 (50MP)</li>
+                            <li>Baterai 5500mAh dengan 65W HyperCharge</li>
+                            <li>Layar 6.78" AMOLED 144Hz Delta-E &lt; 1</li>
+                        </ul>
+                        <div class="catalog-card-footer">
+                            <div class="price-tag">Rp 10.999.000 <small>12GB / 256GB</small></div>
+                            <div class="card-btn-group">
+                                <button type="button" class="btn-outline-sm" data-modal-title="ASUS Zenfone 11 Ultra" data-modal-desc="Zenfone 11 Ultra menghadirkan fotografi video super stabil berkat 6-Axis Hybrid Gimbal Stabilizer 3.0 dan daya tahan baterai hingga 26 jam penggunaan aktif." data-modal-img="img/content-img6.jpg">Detail</button>
+                                <a href="store.html" class="btn-solid-sm">Beli</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <!-- Official ASUS Indonesia Multi-Column Footer -->
+    <footer class="asus-footer">
+        <div class="footer-wrap">
+            <div class="footer-col">
+                <p class="footer-heading">Belanja dan Pelajari</p>
+                <p class="footer-subhead">Mobile / Handhelds</p>
+                <ul>
+                    <li><a href="mobile.html#rog-phone">Ponsel</a></li>
+                    <li><a href="mobile.html#handheld">Aksesoris & Handheld</a></li>
+                </ul>
+                <p class="footer-subhead">Laptop</p>
+                <ul>
+                    <li><a href="laptop.html#vivobook">Untuk Rumah</a></li>
+                    <li><a href="laptop.html#expertbook">Untuk Kerja</a></li>
+                    <li><a href="laptop.html#zenbook">Untuk Kreator</a></li>
+                    <li><a href="laptop.html#education">Untuk Pelajar</a></li>
+                    <li><a href="laptop.html#gaming">Untuk Gaming</a></li>
+                </ul>
+                <p class="footer-subhead">Monitor / Desktop</p>
+                <ul>
+                    <li><a href="display.html#rog-monitor">Monitor</a></li>
+                    <li><a href="display.html#proart">Proyektor & ProArt</a></li>
+                    <li><a href="display.html#desktop">All-in-One PC</a></li>
+                    <li><a href="display.html#desktop">PC Tower & Mini PC</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading desktop-spacer">&nbsp;</p>
+                <p class="footer-subhead">Motherboard / Komponen</p>
+                <ul>
+                    <li><a href="components.html#motherboard">Motherboard</a></li>
+                    <li><a href="components.html#gpu">Kartu Grafis</a></li>
+                    <li><a href="components.html#psu">Casing & Power Supply</a></li>
+                    <li><a href="components.html#cooling">Pendingin AIO</a></li>
+                </ul>
+                <p class="footer-subhead">Jaringan / IoT / Server</p>
+                <ul>
+                    <li><a href="networking.html#wifi7">WiFi 7</a></li>
+                    <li><a href="networking.html#wifi7">Router WiFi</a></li>
+                    <li><a href="networking.html#zenwifi">Whole Home Mesh WiFi System</a></li>
+                    <li><a href="networking.html#business-net">Jaringan Bisnis</a></li>
+                    <li><a href="networking.html#business-net">AIoT & Solusi Industri</a></li>
+                    <li><a href="networking.html#business-net">Server</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading desktop-spacer">&nbsp;</p>
+                <p class="footer-subhead">Aksesoris</p>
+                <ul>
+                    <li><a href="accessories.html#peripherals">Keyboard</a></li>
+                    <li><a href="accessories.html#peripherals">Mouse dan Mouse Pad</a></li>
+                    <li><a href="accessories.html#peripherals">Headset dan Audio</a></li>
+                    <li><a href="accessories.html#bags">Tas, Sarung, dan Pelindung</a></li>
+                    <li><a href="accessories.html#power">Adaptor dan Pengisi Daya</a></li>
+                    <li><a href="accessories.html#power">Dock, Dongle, dan Kabel</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading">Pelajari Lebih Lanjut</p>
+                <ul>
+                    <li><a href="display.html#proart">Asus Design Center</a></li>
+                    <li><a href="display.html#proart">ASUSPRO</a></li>
+                    <li><a href="business.html">Solusi Otomotif & Bisnis</a></li>
+                    <li><a href="business.html#education">ASUS Education</a></li>
+                    <li><a href="store.html">ASUS Online Store</a></li>
+                </ul>
+                <p class="footer-heading mt-24">Dukungan</p>
+                <ul>
+                    <li><a href="support.html#rma">Cek Status Perbaikan</a></li>
+                    <li><a href="support.html#service-centers">Cari Lokasi Servis</a></li>
+                    <li><a href="support.html#register">Registrasi Produk</a></li>
+                    <li><a href="support.html#contact">Hubungi Kami</a></li>
+                    <li><a href="support.html#myasus">MyASUS</a></li>
+                    <li><a href="support.html#security">ASUS Security Advisory</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading">Tentang Kami</p>
+                <ul>
+                    <li><a href="business.html#about">Tentang ASUS</a></li>
+                    <li><a href="index.html#campaigns">Berita & Acara</a></li>
+                    <li><a href="business.html">Hubungan Investor</a></li>
+                    <li><a href="business.html">About CSR for global</a></li>
+                    <li><a href="support.html#contact">Press Room</a></li>
+                    <li><a href="support.html#contact">ASUSTOR Inc.</a></li>
+                    <li><a href="support.html#contact">ASUS Cloud Corporation</a></li>
+                    <li><a href="support.html#contact">UniMax Electronics Inc.</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <div class="footer-legal">
+                    <span>&copy; ASUSTeK Computer Inc. Hak cipta dilindungi undang-undang.</span>
+                    <span class="sep">|</span>
+                    <a href="support.html">Ketentuan Penggunaan</a>
+                    <span class="sep">|</span>
+                    <a href="support.html">Kebijakan Privasi</a>
+                </div>
+                <div class="footer-locale">
+                    <span>Indonesia / Bahasa Indonesia</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Quick-View Product / Campaign Modal -->
+    <div class="asus-modal-backdrop" id="asusModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="asus-modal">
+            <button class="asus-modal-close" id="asusModalClose" aria-label="Tutup Jendela">&times;</button>
+            <div class="asus-modal-body">
+                <img id="modalImg" src="img/content-img6.jpg" alt="Pratinjau Produk" />
+                <div class="asus-modal-info">
+                    <span class="modal-kicker">ASUS Indonesia</span>
+                    <h3 id="modalTitle">Judul Produk</h3>
+                    <p id="modalDesc">Deskripsi singkat produk atau kampanye ASUS Indonesia.</p>
+                    <div class="modal-actions">
+                        <a href="store.html" class="btn-primary">Beli di ASUS Store</a>
+                        <button type="button" class="btn-secondary" id="modalDoneBtn">Tutup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

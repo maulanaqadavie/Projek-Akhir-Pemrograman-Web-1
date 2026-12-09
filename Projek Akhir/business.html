@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Solusi TI menyeluruh ASUS Business untuk UKM, Enterprise, dan Pendidikan di Indonesia, lengkap dengan laporan keamanan Gartner dan lini ExpertBook." />
+    <title>ASUS Business & Pendidikan | Solusi Enterprise & Sekolah</title>
+    <link rel="shortcut icon" href="img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head><body>
+    <!-- Top Brand Sub-Bar (Official ASUS Indonesia Utility Bar) -->
+    <div class="top-utility-bar">
+        <div class="utility-inner">
+            <div class="subbrand-links">
+                <a href="mobile.html" title="Republic of Gamers">
+                    <img src="img/rog-wordmark.svg" alt="ROG" />
+                </a>
+                <span class="util-divider"></span>
+                <a href="display.html#proart" title="ProArt">
+                    <img src="img/proart-wordmark.svg" alt="ProArt" />
+                </a>
+                <span class="util-divider"></span>
+                <a href="networking.html#business-net" title="ASUS IoT">
+                    <img src="img/iot-wordmark.svg" alt="IoT" />
+                </a>
+            </div>
+            <div class="utility-links">
+                <a href="business.html" class="active-util">Bisnis</a>
+                <span class="util-divider"></span>
+                <a href="store.html" class="">ASUS Online Store</a>
+                <span class="util-divider"></span>
+                <a href="support.html#myasus">MyASUS</a>
+                <span class="util-divider"></span>
+                <a href="index.html" class="region-badge">Indonesia</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="main-header-inner">
+            <div class="left-header">
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka Menu Navigasi">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <a href="index.html" class="asus-brand-logo" aria-label="ASUS Indonesia Beranda">
+                    <img src="img/logo-001.svg" alt="ASUS Logo" />
+                </a>
+            </div>
+
+            <nav class="center-header" aria-label="Menu Utama">
+                <ul class="nav-list">
+                    <li><a href="mobile.html" class="nav-item" data-menu="mobile">Mobile / Handhelds</a></li>
+                    <li><a href="laptop.html" class="nav-item" data-menu="laptop">Laptop</a></li>
+                    <li><a href="display.html" class="nav-item" data-menu="display">Monitor / Desktop</a></li>
+                    <li><a href="components.html" class="nav-item" data-menu="components">Motherboard / Komponen</a></li>
+                    <li><a href="networking.html" class="nav-item" data-menu="networking">Jaringan / IoT / Server</a></li>
+                    <li><a href="accessories.html" class="nav-item" data-menu="accessories">Aksesoris</a></li>
+                </ul>
+            </nav>
+
+            <div class="right-header">
+                <a href="store.html" class="right-link hide-mobile ">Toko</a>
+                <a href="support.html" class="right-link hide-mobile ">Dukungan</a>
+                <button class="icon-action-btn" id="searchToggleBtn" aria-label="Cari Produk ASUS">
+                    <img src="img/header_search_light_hover.svg" alt="Cari" />
+                </button>
+                <div class="account-menu-wrapper">
+                    <button class="icon-action-btn" id="accountToggleBtn" aria-label="Akun ASUS">
+                        <img src="img/header_logout_light_hover.svg" alt="Akun" />
+                    </button>
+                    <div class="account-dropdown" id="accountDropdown">
+                        <div class="account-dropdown-header">Anggota ASUS</div>
+                        <a href="support.html#myasus">Masuk ke MyASUS</a>
+                        <a href="support.html#register">Registrasi Produk</a>
+                        <a href="support.html#rma">Status Perbaikan</a>
+                        <a href="store.html">Keranjang ASUS Store</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hover Mega-Menu Dropdown -->
+        <div class="mega-menu" id="megaMenu">
+            <div class="mega-menu-inner" id="megaMenuContent"></div>
+        </div>
+
+        <!-- Expandable Live Search Drawer -->
+        <div class="search-drawer" id="searchDrawer">
+            <div class="search-drawer-inner">
+                <div class="search-input-box">
+                    <img src="img/header_search_light_hover.svg" alt="Cari" />
+                    <input type="text" id="asusSearchInput" placeholder="Cari produk ASUS (mis. Zenbook, ExpertBook, Z790, ROG Swift, AiMesh)..." autocomplete="off" />
+                    <button type="button" id="searchCloseBtn" aria-label="Tutup Pencarian">&times;</button>
+                </div>
+                <div class="search-suggestions">
+                    <span class="suggestion-label">Pencarian Populer:</span>
+                    <button type="button" class="search-chip" data-query="Zenbook">ASUS Zenbook 14 OLED</button>
+                    <button type="button" class="search-chip" data-query="ExpertBook">ExpertBook B5 OLED</button>
+                    <button type="button" class="search-chip" data-query="Z790">NEW ASUS Z790</button>
+                    <button type="button" class="search-chip" data-query="ROG">ROG Swift 360Hz</button>
+                    <button type="button" class="search-chip" data-query="AiMesh">Extendable Router</button>
+                </div>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer-backdrop" id="mobileBackdrop"></div>
+    <aside class="mobile-drawer" id="mobileDrawer" aria-label="Navigasi Seluler">
+        <div class="mobile-drawer-header">
+            <img src="img/logo-001.svg" alt="ASUS" />
+            <button id="mobileCloseBtn" aria-label="Tutup Menu">&times;</button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="mobile.html">Mobile / Handhelds</a></li>
+            <li><a href="laptop.html">Laptop</a></li>
+            <li><a href="display.html">Monitor / Desktop</a></li>
+            <li><a href="components.html">Motherboard / Komponen</a></li>
+            <li><a href="networking.html">Jaringan / IoT / Server</a></li>
+            <li><a href="accessories.html">Aksesoris</a></li>
+            <li><a href="business.html">ASUS Business & Pendidikan</a></li>
+            <li><a href="store.html">ASUS Online Store</a></li>
+            <li><a href="support.html">Dukungan & Service Center</a></li>
+        </ul>
+    </aside>
+    <div class="breadcrumb-bar">
+        <div class="breadcrumb-inner">
+            <a href="index.html">Beranda</a> <span>/</span> <span class="current">ASUS Business &amp; Pendidikan</span>
+        </div>
+    </div>
+
+    <main>
+        <section class="gartner-banner" style="background-image: url('img/main_hero_img2.jpg');">
+            <div class="gartner-inner">
+                <div class="gartner-copy">
+                    <span class="gartner-badge">ASUS BUSINESS &times; Gartner</span>
+                    <div class="text1">Aset Paling Berharga Anda</div>
+                    <div class="text2">Lindungi data perusahaan Anda dengan perangkat keras berkeamanan tinggi, enkripsi TPM 2.0, dan manajemen jarak jauh ASUS Control Center.</div>
+                    <a href="#form-b2b" class="btn-primary">Konsultasi Pengadaan B2B</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="subpage-section" id="about">
+            <div class="subpage-section-header">
+                <div>
+                    <h2>Solusi Terpadu untuk Bisnis &amp; Pendidikan</h2>
+                    <p>Dukungan perangkat, layanan purnajual prioritas, serta kustomisasi sistem bagi perusahaan dan institusi pendidikan.</p>
+                </div>
+            </div>
+
+            <div class="campaigns-grid">
+                <article class="campaign-card">
+                    <div class="campaign-img-wrap">
+                        <img src="img/asus_business.webp" alt="Solusi UKM & Enterprise" />
+                    </div>
+                    <div class="campaign-info">
+                        <h3>Upgrade to Incredible SMB Solutions</h3>
+                        <p>Perangkat ringkas dan andal untuk usaha kecil dan menengah dengan garansi internasional dan dukungan teknis cepat.</p>
+                        <a href="laptop.html#expertbook" class="card-cta">Lihat Seri ExpertBook &rsaquo;</a>
+                    </div>
+                </article>
+
+                <article class="campaign-card" id="education">
+                    <div class="campaign-img-wrap">
+                        <img src="img/asus_education.webp" alt="ASUS Education" />
+                    </div>
+                    <div class="campaign-info">
+                        <h3>ASUS Education: Upgrading Education</h3>
+                        <p>Laptop tangguh standar militer MIL-STD-810H dengan pelindung anti-bakteri untuk siswa, guru, dan laboratorium kampus.</p>
+                        <a href="laptop.html#education" class="card-cta">Lihat Laptop Edukasi &rsaquo;</a>
+                    </div>
+                </article>
+
+                <article class="campaign-card">
+                    <div class="campaign-img-wrap">
+                        <img src="img/content-img2.jpg" alt="Keamanan Kelas Enterprise" />
+                    </div>
+                    <div class="campaign-info">
+                        <h3>Keamanan &amp; Manajemen ASUS Control Center</h3>
+                        <p>Pantau inventaris aset TI, pembaruan BIOS terpusat, dan penguncian port USB secara jarak jauh untuk seluruh cabang kantor.</p>
+                        <a href="#form-b2b" class="card-cta">Ajukan Demo Solusi &rsaquo;</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Interactive B2B Inquiry Form -->
+            <div class="interactive-panel" id="form-b2b">
+                <h3>Formulir Permintaan Penawaran Bisnis &amp; Institusi (B2B)</h3>
+                <p>Tim Account Manager ASUS Business Indonesia siap membantu perencanaan pengadaan perangkat perusahaan atau kampus Anda.</p>
+                <form id="b2bInquiryForm">
+                    <div class="form-row-grid">
+                        <div class="form-group">
+                            <label for="b2bCompany">Nama Perusahaan / Institusi</label>
+                            <input type="text" id="b2bCompany" placeholder="Contoh: PT Nusantara Digital / Universitas..." required />
+                        </div>
+                        <div class="form-group">
+                            <label for="b2bEmail">Email Kerja / Institusi</label>
+                            <input type="email" id="b2bEmail" placeholder="nama@perusahaan.co.id" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="b2bQty">Estimasi Kebutuhan Unit</label>
+                            <select id="b2bQty">
+                                <option value="10 – 25 Unit">10 – 25 Unit</option>
+                                <option value="26 – 100 Unit">26 – 100 Unit</option>
+                                <option value="Lebih dari 100 Unit">Lebih dari 100 Unit</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div style="margin-top: 16px;">
+                        <button type="submit" class="btn-primary">Kirim Permintaan Penawaran</button>
+                    </div>
+                </form>
+                <div class="panel-result-box" id="b2bFeedback" style="display:none;"></div>
+            </div>
+        </section>
+    </main>
+    <!-- Official ASUS Indonesia Multi-Column Footer -->
+    <footer class="asus-footer">
+        <div class="footer-wrap">
+            <div class="footer-col">
+                <p class="footer-heading">Belanja dan Pelajari</p>
+                <p class="footer-subhead">Mobile / Handhelds</p>
+                <ul>
+                    <li><a href="mobile.html#rog-phone">Ponsel</a></li>
+                    <li><a href="mobile.html#handheld">Aksesoris & Handheld</a></li>
+                </ul>
+                <p class="footer-subhead">Laptop</p>
+                <ul>
+                    <li><a href="laptop.html#vivobook">Untuk Rumah</a></li>
+                    <li><a href="laptop.html#expertbook">Untuk Kerja</a></li>
+                    <li><a href="laptop.html#zenbook">Untuk Kreator</a></li>
+                    <li><a href="laptop.html#education">Untuk Pelajar</a></li>
+                    <li><a href="laptop.html#gaming">Untuk Gaming</a></li>
+                </ul>
+                <p class="footer-subhead">Monitor / Desktop</p>
+                <ul>
+                    <li><a href="display.html#rog-monitor">Monitor</a></li>
+                    <li><a href="display.html#proart">Proyektor & ProArt</a></li>
+                    <li><a href="display.html#desktop">All-in-One PC</a></li>
+                    <li><a href="display.html#desktop">PC Tower & Mini PC</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading desktop-spacer">&nbsp;</p>
+                <p class="footer-subhead">Motherboard / Komponen</p>
+                <ul>
+                    <li><a href="components.html#motherboard">Motherboard</a></li>
+                    <li><a href="components.html#gpu">Kartu Grafis</a></li>
+                    <li><a href="components.html#psu">Casing & Power Supply</a></li>
+                    <li><a href="components.html#cooling">Pendingin AIO</a></li>
+                </ul>
+                <p class="footer-subhead">Jaringan / IoT / Server</p>
+                <ul>
+                    <li><a href="networking.html#wifi7">WiFi 7</a></li>
+                    <li><a href="networking.html#wifi7">Router WiFi</a></li>
+                    <li><a href="networking.html#zenwifi">Whole Home Mesh WiFi System</a></li>
+                    <li><a href="networking.html#business-net">Jaringan Bisnis</a></li>
+                    <li><a href="networking.html#business-net">AIoT & Solusi Industri</a></li>
+                    <li><a href="networking.html#business-net">Server</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading desktop-spacer">&nbsp;</p>
+                <p class="footer-subhead">Aksesoris</p>
+                <ul>
+                    <li><a href="accessories.html#peripherals">Keyboard</a></li>
+                    <li><a href="accessories.html#peripherals">Mouse dan Mouse Pad</a></li>
+                    <li><a href="accessories.html#peripherals">Headset dan Audio</a></li>
+                    <li><a href="accessories.html#bags">Tas, Sarung, dan Pelindung</a></li>
+                    <li><a href="accessories.html#power">Adaptor dan Pengisi Daya</a></li>
+                    <li><a href="accessories.html#power">Dock, Dongle, dan Kabel</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading">Pelajari Lebih Lanjut</p>
+                <ul>
+                    <li><a href="display.html#proart">Asus Design Center</a></li>
+                    <li><a href="display.html#proart">ASUSPRO</a></li>
+                    <li><a href="business.html">Solusi Otomotif & Bisnis</a></li>
+                    <li><a href="business.html#education">ASUS Education</a></li>
+                    <li><a href="store.html">ASUS Online Store</a></li>
+                </ul>
+                <p class="footer-heading mt-24">Dukungan</p>
+                <ul>
+                    <li><a href="support.html#rma">Cek Status Perbaikan</a></li>
+                    <li><a href="support.html#service-centers">Cari Lokasi Servis</a></li>
+                    <li><a href="support.html#register">Registrasi Produk</a></li>
+                    <li><a href="support.html#contact">Hubungi Kami</a></li>
+                    <li><a href="support.html#myasus">MyASUS</a></li>
+                    <li><a href="support.html#security">ASUS Security Advisory</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading">Tentang Kami</p>
+                <ul>
+                    <li><a href="business.html#about">Tentang ASUS</a></li>
+                    <li><a href="index.html#campaigns">Berita & Acara</a></li>
+                    <li><a href="business.html">Hubungan Investor</a></li>
+                    <li><a href="business.html">About CSR for global</a></li>
+                    <li><a href="support.html#contact">Press Room</a></li>
+                    <li><a href="support.html#contact">ASUSTOR Inc.</a></li>
+                    <li><a href="support.html#contact">ASUS Cloud Corporation</a></li>
+                    <li><a href="support.html#contact">UniMax Electronics Inc.</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <div class="footer-legal">
+                    <span>&copy; ASUSTeK Computer Inc. Hak cipta dilindungi undang-undang.</span>
+                    <span class="sep">|</span>
+                    <a href="support.html">Ketentuan Penggunaan</a>
+                    <span class="sep">|</span>
+                    <a href="support.html">Kebijakan Privasi</a>
+                </div>
+                <div class="footer-locale">
+                    <span>Indonesia / Bahasa Indonesia</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Quick-View Product / Campaign Modal -->
+    <div class="asus-modal-backdrop" id="asusModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="asus-modal">
+            <button class="asus-modal-close" id="asusModalClose" aria-label="Tutup Jendela">&times;</button>
+            <div class="asus-modal-body">
+                <img id="modalImg" src="img/content-img6.jpg" alt="Pratinjau Produk" />
+                <div class="asus-modal-info">
+                    <span class="modal-kicker">ASUS Indonesia</span>
+                    <h3 id="modalTitle">Judul Produk</h3>
+                    <p id="modalDesc">Deskripsi singkat produk atau kampanye ASUS Indonesia.</p>
+                    <div class="modal-actions">
+                        <a href="store.html" class="btn-primary">Beli di ASUS Store</a>
+                        <button type="button" class="btn-secondary" id="modalDoneBtn">Tutup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
