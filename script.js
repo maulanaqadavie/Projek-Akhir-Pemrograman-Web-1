@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 { label: 'Lihat Semua Mobile / Handhelds →', url: 'mobile.html' }
             ],
             cards: [
-                { title: 'ROG Ally & Gaming', desc: 'Gaming PC portabel bertenaga tinggi di genggaman Anda', img: 'img/game.jpg', url: 'mobile.html' },
+                { title: 'ROG Ally & Gaming', desc: 'Gaming PC portabel bertenaga tinggi di genggaman Anda', img: 'img/ROG Ally (RC71L) Z1 Extreme.jpg', url: 'mobile.html' },
                 { title: 'Ekosistem Monitor & Mobile', desc: 'Lengkapi setup gaming mobile dan desktop Anda', img: 'img/monitor_360hz.webp', url: 'display.html' }
             ]
         },
@@ -233,7 +233,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { name: 'ROG Ally & Handheld Gaming', cat: 'Mobile / Handhelds', img: 'img/game.jpg', url: 'mobile.html' },
         { name: 'ROG Swift 360Hz Gaming Monitor', cat: 'Monitor / Desktop', img: 'img/monitor_360hz.webp', url: 'display.html' },
         { name: 'NEW ASUS Z790 Motherboard', cat: 'Motherboard / Komponen', img: 'img/main_hero_img.jpg', url: 'components.html#motherboard' },
-        { name: 'TUF Gaming LC II 360 ARGB', cat: 'Komponen • AIO Cooler', img: 'img/content-img3.jpg', url: 'components.html#cooling' },
+        { name: 'TUF Gaming LC II 360 ARGB', cat: 'Komponen • AIO Cooler', img: 'img/TUF Gaming LC II 360 ARGB.png', url: 'components.html#cooling' },
         { name: 'ASUS Extendable Router AiMesh', cat: 'Jaringan / IoT / Server', img: 'img/content-img4.jpg', url: 'networking.html' },
         { name: 'ASUS Business & Education Solutions', cat: 'Bisnis & Pendidikan', img: 'img/asus_business.webp', url: 'business.html' }
     ];
